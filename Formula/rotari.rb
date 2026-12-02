@@ -1,8 +1,8 @@
 class Rotari < Formula
   desc "Serverless workflow engine for repeatable shell-command jobs"
   homepage "https://github.com/rotari-dev/rotari"
-  url "https://github.com/rotari-dev/rotari/archive/refs/tags/v0.1.33.tar.gz"
-  sha256 "d531c92d0ed4d2f503181af6b4c2fc2b6ea243fcbe85bec0a24ea84703209f22"
+  url "https://github.com/rotari-dev/rotari/archive/refs/tags/v0.1.34.tar.gz"
+  sha256 "959c07535b0a6aa4909800a70294f97533934800a95a8d96acd5aaacecfe338a"
   license "MIT"
 
   depends_on "go" => :build
