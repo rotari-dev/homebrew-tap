@@ -9,7 +9,7 @@ class Rotari < Formula
 
   def install
     system "go", "build", "-trimpath",
-           "-ldflags", "-s -w -X main.version=#{version}",
+           "-ldflags", "-s -w -X main.version=v#{version} -X main.installSource=homebrew",
            "-o", bin/"rotari", "./cmd/rotari"
   end
 
